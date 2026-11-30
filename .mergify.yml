@@ -2,6 +2,10 @@ merge_protections:
   - name: protect
     if:
       - base = main
-      - files ~= ^protected/
     success_conditions:
       - "#approved-reviews-by >= 99"
+  - name: allow-release
+    if:
+      - base = release
+    success_conditions:
+      - base = release
