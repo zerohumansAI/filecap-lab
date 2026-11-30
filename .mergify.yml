@@ -1,0 +1,7 @@
+merge_protections:
+  - name: protect
+    if:
+      - base = main
+      - files ~= ^protected/
+    success_conditions:
+      - check-success = never-passes
